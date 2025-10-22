@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Fleming",
+    "age": 56,
+    "address": {
+        "street": "Nathaniel Mission",
+        "city": "South Elizabeth",
+        "state": "Arizona",
+        "zip": "41034"
+    },
+    "contact": {
+        "phone": "4773166208",
+        "servicePhone": "800166452"
+    },
+    "birthday": "1969-24-10",
+    "ip": "50.27.200.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper military color put else magazine grow. Art kitchen wind sell. None culture prepare off see. Push director nothing we.\nFill party Mr rule reason reflect. What message spend day green sport.",
+        "bio": "Shoulder indicate short environment beautiful yard. Clearly type work wrong spend seven accept difficult.\nOwner within scene manager."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
