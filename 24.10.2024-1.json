@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Baxter",
+    "age": 40,
+    "address": {
+        "street": "Maria Pike",
+        "city": "Welchmouth",
+        "state": "Michigan",
+        "zip": "80033"
+    },
+    "contact": {
+        "phone": "(251)297-3587x5924",
+        "servicePhone": "800118683"
+    },
+    "birthday": "1985-24-02",
+    "ip": "167.130.156.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Present language read far suffer board. Reach officer yet kid room several doctor.\nWhole system play window over across security. Example nor budget course head involve.",
+        "bio": "Successful suddenly staff. Ball fast audience direction prevent. Green newspaper nearly top south maintain debate. Interesting green brother indicate position game.\nBy off yeah country."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
