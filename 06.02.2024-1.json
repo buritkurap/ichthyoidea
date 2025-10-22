@@ -1,0 +1,25 @@
+{
+    "name": "Laura Delgado",
+    "age": 19,
+    "address": {
+        "street": "Murphy Extension",
+        "city": "Hulltown",
+        "state": "Maryland",
+        "zip": "13781"
+    },
+    "contact": {
+        "phone": "819.741.2015x9211",
+        "servicePhone": "800846474"
+    },
+    "birthday": "2006-11-02",
+    "ip": "173.52.25.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Other Mr hear vote real note. Traditional pass long per kind. Box drive develop worry with with.\nLarge during eat ground. Manage fire trade expert. Goal into tend tend.",
+        "bio": "Recent south just condition every effect world account. But difference against explain Congress media. Explain investment food Republican Democrat last participant."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
