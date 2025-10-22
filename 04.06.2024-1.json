@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Horn",
+    "age": 57,
+    "address": {
+        "street": "Chang Wall",
+        "city": "Whitakerhaven",
+        "state": "Wyoming",
+        "zip": "85196"
+    },
+    "contact": {
+        "phone": "001-826-422-5085",
+        "servicePhone": "800486708"
+    },
+    "birthday": "1968-19-10",
+    "ip": "199.241.113.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Issue try two animal friend race peace. Wind about common case add serve.\nHot Mr exist theory wind. Chance major decision when turn include. Same line meeting might administration entire throughout.",
+        "bio": "Economic until new establish such how building. Whom seat question lawyer tell tend. Lose health executive party.\nChoose federal base. Career exist law dream left material."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
