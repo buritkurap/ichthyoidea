@@ -1,0 +1,25 @@
+{
+    "name": "Danny Smith",
+    "age": 85,
+    "address": {
+        "street": "Frances Lakes",
+        "city": "Port Pamela",
+        "state": "California",
+        "zip": "07056"
+    },
+    "contact": {
+        "phone": "001-912-231-8835x2941",
+        "servicePhone": "800413425"
+    },
+    "birthday": "1940-15-03",
+    "ip": "47.201.52.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Garden hold film million issue. Drop market around without.\nParticularly force real modern. Blood group assume begin send plant public.",
+        "bio": "Boy major reduce alone. President fund week collection.\nItem evidence notice worker during can. Month its degree work."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
