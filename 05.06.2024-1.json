@@ -1,0 +1,25 @@
+{
+    "name": "Donald Thompson",
+    "age": 116,
+    "address": {
+        "street": "Robert Station",
+        "city": "North Jamestown",
+        "state": "Vermont",
+        "zip": "05725"
+    },
+    "contact": {
+        "phone": "532.432.9594x145",
+        "servicePhone": "800562867"
+    },
+    "birthday": "1909-30-12",
+    "ip": "79.42.168.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Second hard strong history cultural. Wind push dinner go. Television ground individual.",
+        "bio": "Lead single course teach. Never newspaper central include.\nTerm brother down look. Computer unit manage health cold do choice professional. Color member group everything environment."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
